@@ -1,6 +1,6 @@
 # Hi, I’m Ryan 👋
 
-📍 **Saint George, UT** · 🚀 **Founder @ Mifune**
+📍 **UTAH** · 🚀 **Founder @ Mifune**
 
 [![Mifune](https://img.shields.io/badge/-Mifune-000000?style=flat-square&logo=firefox&logoColor=white)](https://mifune.dev)
 [![AGRO](https://img.shields.io/badge/-AGRO-181717?style=flat-square&logo=github&logoColor=white)](https://agro.mifune.dev)
@@ -24,12 +24,12 @@ We build follow-up, admin, CRM, reporting, and internal workflow automations wit
 ### 🏗️ [AGRO (Agent Governance Runtime Orchestrator)](https://agro.mifune.dev)
 A portable Docker agent harness: one repo per sandbox, one isolated workspace, versioned state for coding agents like Claude Code, Codex, OpenCode, and Pi.
 
-- **Docs:** https://agro.mifune.dev
+- **Docs:** https://mifune.dev/docs
 - **Code:** https://github.com/mifunedev/agro
 - **Install:**
 
 ```bash
-curl -fsSL https://agro.mifune.dev/install.sh | bash
+curl -fsSL https://mifune.dev/install.sh | bash
 ```
 
 ### 🎼 [Orchestra](https://github.com/mifunedev/orchestra)

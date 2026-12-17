@@ -6,7 +6,7 @@
 [![AGRO](https://img.shields.io/badge/-AGRO-181717?style=flat-square&logo=github&logoColor=white)](https://agro.mifune.dev)
 [![GitHub](https://img.shields.io/badge/-ryaneggz-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ryaneggz)
 [![LinkedIn](https://img.shields.io/badge/-Ryan_Eggleston-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ryan-eggleston)
-[![X](https://img.shields.io/badge/-JohnEggz-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/JohnEggz)
+[![X](https://img.shields.io/badge/-ryeggz-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ryeggz)
 [![Twitch](https://img.shields.io/badge/-ryaneggz-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/ryaneggz)
 [![YouTube](https://img.shields.io/badge/-ryaneggz-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@ryaneggz)
 
